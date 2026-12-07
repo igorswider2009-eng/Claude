@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="title desc">
+  <title id="title">In This Town — blocky game short graphic</title>
+  <desc id="desc">A bright, vertical, blocky game-inspired town with a player running toward a glowing exit beneath the words Everyone froze… except me!</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#73dcff"/><stop offset="1" stop-color="#d7f8ff"/></linearGradient>
+    <linearGradient id="portal" x2="0" y2="1"><stop stop-color="#fff76a"/><stop offset="1" stop-color="#ff8e27"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="24" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#10204a" flood-opacity=".35"/></filter>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#sky)"/>
+  <circle cx="885" cy="370" r="115" fill="#fff39b" opacity=".95"/>
+  <g fill="#fff" opacity=".8"><rect x="95" y="340" width="180" height="50" rx="25"/><rect x="145" y="300" width="95" height="75" rx="30"/><rect x="700" y="570" width="215" height="44" rx="22"/><rect x="760" y="530" width="100" height="65" rx="28"/></g>
+  <!-- colorful blocky town -->
+  <g stroke="#26376d" stroke-width="12" stroke-linejoin="round">
+    <path d="M-30 840 185 660 400 840v570H-30z" fill="#ff7868"/><path d="M-5 835 185 680 374 835" fill="none" stroke="#fff0c1" stroke-width="20"/>
+    <rect x="58" y="900" width="95" height="115" rx="8" fill="#a6efff"/><rect x="235" y="900" width="95" height="115" rx="8" fill="#a6efff"/><rect x="145" y="1130" width="100" height="280" rx="8" fill="#744bc2"/>
+    <path d="M665 775 845 625 1025 775v635H665z" fill="#a773ff"/><path d="m680 770 165-130 165 130" fill="none" stroke="#fff0c1" stroke-width="20"/>
+    <rect x="710" y="850" width="95" height="110" rx="8" fill="#a6efff"/><rect x="885" y="850" width="95" height="110" rx="8" fill="#a6efff"/><rect x="795" y="1110" width="100" height="300" rx="8" fill="#ffcf5c"/>
+  </g>
+  <path d="M0 1390h1080v530H0z" fill="#5365a8"/>
+  <path d="M0 1450h1080" stroke="#7282c1" stroke-width="18" stroke-dasharray="70 42"/>
+  <!-- exit portal -->
+  <ellipse cx="540" cy="1355" rx="128" ry="210" fill="#ffe65b" opacity=".45" filter="url(#glow)"/>
+  <path d="M435 1440v-185a105 105 0 0 1 210 0v185z" fill="url(#portal)" stroke="#fff6a8" stroke-width="18" filter="url(#shadow)"/>
+  <text x="540" y="1295" text-anchor="middle" font-family="Arial,sans-serif" font-size="35" font-weight="900" fill="#744000">EXIT</text>
+  <!-- generic blocky runner -->
+  <g transform="translate(500 1480) rotate(-8)" stroke="#18264f" stroke-width="12" stroke-linejoin="round" filter="url(#shadow)">
+    <rect x="8" y="0" width="100" height="100" rx="14" fill="#ffd2a1"/>
+    <path d="M6 22q50-65 105 0v25H6z" fill="#26376d"/>
+    <rect x="-4" y="108" width="125" height="145" rx="20" fill="#29c7b8"/>
+    <path d="M20 242 0 360h48l39-100M95 245l45 100h-51l-35-90" fill="#ffbd43"/>
+    <path d="m-7 130-65 80 38 24 61-61M118 131l61 62-34 34-65-54" fill="#ffd2a1"/>
+    <circle cx="39" cy="60" r="6" fill="#18264f" stroke="none"/><circle cx="79" cy="60" r="6" fill="#18264f" stroke="none"/>
+    <path d="M45 79q15 12 30 0" fill="none"/>
+  </g>
+  <!-- high-contrast title -->
+  <g font-family="Arial,sans-serif" font-weight="1000" text-anchor="middle" filter="url(#shadow)" paint-order="stroke">
+    <text x="540" y="205" font-size="61" letter-spacing="7" fill="#fff" stroke="#26376d" stroke-width="14">IN THIS TOWN</text>
+    <text x="540" y="325" font-size="81" fill="#fff" stroke="#26376d" stroke-width="18">EVERYONE FROZE…</text>
+    <text x="540" y="425" font-size="81" fill="#ffec55" stroke="#26376d" stroke-width="18">EXCEPT ME!</text>
+  </g>
+  <g transform="rotate(-5 540 1740)" filter="url(#shadow)"><rect x="220" y="1685" width="640" height="112" rx="32" fill="#fff" stroke="#26376d" stroke-width="10"/><text x="540" y="1760" text-anchor="middle" font-family="Arial,sans-serif" font-size="42" font-weight="900" fill="#26376d">WOULD YOU ESCAPE? 👇</text></g>
+</svg>
